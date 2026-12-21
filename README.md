@@ -6,8 +6,8 @@
 
 **Learn. Explain. Apply.**
 
-A practice app for mid-level and senior front-end interviews, with TypeScript as the main focus:
-200 authored questions and exercises in 16 areas, eight short TypeScript lessons and spaced review,
+A practice app for mid-level and senior front-end and JavaScript full-stack interviews, with TypeScript as the main focus:
+260 authored questions and exercises in 21 areas, eight short TypeScript lessons and spaced review,
 in Serbian and English.
 
 [**Open the app →**](https://danilo3110.github.io/frontend-interview-lab-app/)
@@ -30,9 +30,9 @@ answer them on your own. There is no account and no AI grading, and nothing leav
 
 ## Features
 
-- **Question bank** — 200 questions and exercises in 16 areas: TypeScript, JavaScript, React, web foundations,
+- **Question bank** — 260 questions and exercises in 21 areas: TypeScript, JavaScript, React, web foundations,
   libraries and data, quality and tools, senior and team lead topics, AI coding tools, Vite, CRA and
-  react-scripts, Node.js, Express.js, Sass/SCSS, Less, UI libraries and Figma, and charts and maps. Search and
+  react-scripts, Node.js, Express.js, Sass/SCSS, Less, UI libraries and Figma, charts and maps, Next.js, SQL/PostgreSQL, Prisma ORM, Tailwind CSS and full-stack JavaScript. Search and
   filter by area, level (Foundations, Mid-level, Senior), format and practice status, and bookmark questions.
 - **Three formats** — quizzes are checked automatically; open exercises and interview questions use a
   rubric-based self-assessment.
