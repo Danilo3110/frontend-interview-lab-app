@@ -1,106 +1,89 @@
 <div align="center">
 
-<img src="./icons/icon-192.png" alt="Frontend Interview Lab icon" width="88" height="88">
+<img src="./icons/icon-192.png" width="76" height="76" alt="Frontend Interview Lab">
 
 # Frontend Interview Lab
 
-**Learn. Explain. Apply.**
+**v3.0.0 · Live app · English & Serbian**
 
-A practice app for mid-level and senior front-end and JavaScript full-stack interviews, with TypeScript as the main focus:
-260 authored questions and exercises in 21 areas, eight short TypeScript lessons and spaced review,
-in Serbian and English.
+Practice mid-level and senior frontend interviews with TypeScript, React and full-stack JavaScript.
 
-[**Open the app →**](https://danilo3110.github.io/frontend-interview-lab-app/)
+[**Open the app**](https://danilo3110.github.io/frontend-interview-lab-app/) · [TypeScript path](https://danilo3110.github.io/frontend-interview-lab-app/#/learn/1) · [Question bank](https://danilo3110.github.io/frontend-interview-lab-app/#/bank) · [Interactive examples](https://danilo3110.github.io/frontend-interview-lab-app/#/lab)
 
-![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white)
+![React](https://img.shields.io/badge/React-19-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-Offline_ready-5A0FC8?logo=pwa&logoColor=white)
 
 </div>
 
-![Today page with the daily plan](./.github/screenshots/today.png)
+![Today in version 3.0 with the six activities in a 21-minute plan and shortcuts to tests and topics](./.github/screenshots/today.png)
 
-## Why it exists
+## Choose a session
 
-Reading answers is easy; explaining them under pressure is not. The app asks first and explains after: you
-answer without help, check yourself against a rubric, and the questions you got wrong come back until you can
-answer them on your own. There is no account and no AI grading, and nothing leaves your browser.
+The app opens in Serbian on a fresh profile. Use **SR → English** to switch the interface, questions and explanations together.
 
-## Features
+| Goal                       | Where to start                                                                                                         |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Find gaps                  | Select **Check your starting point** for a 12-question baseline.                                                       |
+| Build a daily habit        | Choose **7, 11 or 21 minutes** for answers. Allow extra time to read the explanations.                                 |
+| Practise a single question | Choose **By topic → Questions**, then pick an item. Use **Test** on the same card to practise that topic as a set.     |
+| Create a test              | Choose the area, level and length. Optionally limit it to unseen questions. Check the available count before starting. |
+| Rehearse an interview      | Choose **Senior interview** for four scenarios. Explain your choices aloud and compare them with the criteria.         |
+| Check recall               | Try a five-question **Quick quiz** or a 15-question **Mock exam**.                                                     |
 
-- **Question bank** — 260 questions and exercises in 21 areas: TypeScript, JavaScript, React, web foundations,
-  libraries and data, quality and tools, senior and team lead topics, AI coding tools, Vite, CRA and
-  react-scripts, Node.js, Express.js, Sass/SCSS, Less, UI libraries and Figma, charts and maps, Next.js, SQL/PostgreSQL, Prisma ORM, Tailwind CSS and full-stack JavaScript. Search and
-  filter by area, level (Foundations, Mid-level, Senior), format and practice status, and bookmark questions.
-- **Three formats** — quizzes are checked automatically; open exercises and interview questions use a
-  rubric-based self-assessment.
-- **TypeScript path** — eight micro-lessons, each with a mental model, a common trap, a link to the official docs
-  and its own practice set.
-- **Daily training** — a 20–30 minute plan that mixes due reviews, recall, new questions and one coding exercise,
-  plus a baseline check, an unaided test (up to 15 shuffled quiz questions) and senior interview practice.
-- **Explanations** — why the right answer is right, why each wrong option is wrong, an example solution and an
-  optional hint. A hint marks the attempt as assisted.
-- **Progress and review** — coverage by area and recent sessions. Weak answers come back the next day; independent
-  answers come back after 1, 3, 7, 14 and 30 days.
-- **Backup** — export and import progress as JSON (up to 1.5 MB), or clear local progress.
-- **PWA** — installable, works offline after the first visit, light, dark or system theme.
+**Practice** gives feedback after each answer. **Exam** uses multiple choice and holds scores and explanations until the end. A retry starts blank so you can try again before comparing your earlier answer.
 
-| A question with automatic checking | TypeScript path |
-|---|---|
-| ![Quiz question about React state](./.github/screenshots/question.png) | ![TypeScript micro-lessons](./.github/screenshots/typescript-path.png) |
-| **Question bank in the dark theme** | **Progress** |
-| ![Question bank with filters](./.github/screenshots/question-bank-dark.png) | ![Progress by area and recent sessions](./.github/screenshots/progress-dark.png) |
+### Try one example
+
+Starting at zero, what happens after three calls to `setN(n + 1)` in one click handler? [Open the React update queue](https://danilo3110.github.io/frontend-interview-lab-app/#/lab/re01), make a prediction, then switch to `x => x + 1` and step through the queue. The 15 interactive examples use prepared outcomes. They never execute your input.
+
+The [eight TypeScript lessons](https://danilo3110.github.io/frontend-interview-lab-app/#/learn/1) start with values and types, move through narrowing and generics, and finish with an admin screen. You can also explore [SQL joins](https://danilo3110.github.io/frontend-interview-lab-app/#/lab/sql02) or [review a suggested code change](https://danilo3110.github.io/frontend-interview-lab-app/#/lab/ai02).
+
+## Inside a session
+
+| Pick a topic                                                                                                                                                                           | Filter the question bank                                                                                                                                                                  |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [![Topic cards with individual questions and tests](./.github/screenshots/topics.png)](https://danilo3110.github.io/frontend-interview-lab-app/#/)                                     | [![React questions filtered by topic in dark mode](./.github/screenshots/question-bank-dark.png)](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=react)             |
+| **Learn TypeScript**                                                                                                                                                                   | **Trace React state updates**                                                                                                                                                             |
+| [![First TypeScript lesson with an input selector and prediction field](./.github/screenshots/typescript-path.png)](https://danilo3110.github.io/frontend-interview-lab-app/#/learn/1) | [![React state queue with three updater functions and intermediate values](./.github/screenshots/interactive.png)](https://danilo3110.github.io/frontend-interview-lab-app/#/lab/re01)    |
+| **Choose an answer**                                                                                                                                                                   | **Review weak areas**                                                                                                                                                                     |
+| [![A TypeScript question about an unknown external value](./.github/screenshots/question.png)](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=ts)                | [![Sample progress after four attempts, including a seven-day review chart](./.github/screenshots/progress-dark.png)](https://danilo3110.github.io/frontend-interview-lab-app/#/progress) |
 
 ### On a phone
 
-![Frontend Interview Lab on a phone: today, a question and the TypeScript path](./.github/screenshots/mobile.png)
+| Daily plan in Serbian                                                          | Custom TypeScript exam                                                                   | Answer explanation                                                                             |
+| ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| ![Serbian home with four practice shortcuts](./.github/screenshots/mobile.png) | ![Test setup for ten unseen TypeScript questions](./.github/screenshots/mobile-test.png) | ![Dark mode explanation of why unknown requires narrowing](./.github/screenshots/feedback.png) |
 
-## Install on iPhone
+These screenshots show the published 3.0.0 app with sample activity. Mobile views use a 390 × 844 browser viewport.
 
-1. Open https://danilo3110.github.io/frontend-interview-lab-app/ in Safari.
-2. Tap **Share → Add to Home Screen**. Turn on **Open as Web App** if it is shown, then tap **Add**.
-3. Open the app from the icon. Offline mode works once the app has been opened online and its files have been
-   cached.
+## Explore all 21 topics
 
-## Data and privacy
+The bank contains **260 items** across both languages. It checks 151 multiple-choice questions automatically and gives you criteria to assess 80 practical tasks and 29 interview prompts.
 
-- Progress, written answers and settings stay in the browser's `localStorage` under the key
-  `frontend-interview-lab.v1`. Nothing is sent to a server or an AI service.
-- There is no sync between devices. The browser and the installed app may keep separate storage, so use the JSON
-  export and import to move progress.
-- Clearing browser data can remove progress. Export a backup first.
+| Area           | Open a filtered question list                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Frontend       | [TypeScript](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=ts) · [JavaScript](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=js) · [React](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=react) · [Web foundations](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=web) · [Libraries and data](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=stack) · [Next.js](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=next) |
+| Backend & SQL  | [Node.js](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=node) · [Express.js](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=express) · [SQL and PostgreSQL](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=sql) · [Prisma ORM](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=prisma) · [Full-stack JavaScript](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=fullstack)                                                                    |
+| CSS & UI       | [Sass and SCSS](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=sass) · [Less](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=less) · [Tailwind CSS](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=tailwind) · [UI libraries and Figma](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=ui) · [Charts and maps](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=viz)                                                                            |
+| Tools & senior | [Vite](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=vite) · [CRA and react-scripts](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=cra) · [Quality and tools](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=quality) · [Senior and team lead](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=senior) · [AI coding tools](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=ai)                                                                |
 
-## Built with
+[Review due items](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?status=due) · [Retry weaker answers](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?status=weak) · [Open bookmarks](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?status=saved)
 
-- React 19 and TypeScript, built with Vite
-- React Router (hash-based routes, so direct links work on static hosting)
-- React Intl for UI messages; question content is loaded per language
-- Zod for content and data validation
-- SCSS, self-hosted DM Sans and IBM Plex Mono fonts
-- Vite PWA / Workbox service worker
+## Progress and offline use
+
+- **Save and resume.** Your answers, bookmarks, review schedule and settings stay in this browser. Changing language keeps the same progress. Choose light, dark or system appearance.
+- **Move to another device.** Export a JSON backup from [Progress](https://danilo3110.github.io/frontend-interview-lab-app/#/progress) before clearing browser data or switching devices. Import the file where you want to continue. The installed app and the browser may have separate storage.
+- **Install on iPhone.** Open [the app](https://danilo3110.github.io/frontend-interview-lab-app/) in Safari, choose **Share → Add to Home Screen**, enable **Open as Web App** if offered and tap **Add**. Open the icon online once so the app can cache its files. External references still need a connection.
+- **Update an installed copy.** If an update is waiting, open **Add to iPhone** on the home page and choose **Load the new version**. The footer shows the installed version.
 
 ## About this repository
 
-This repository holds only the published static build that GitHub Pages serves. The source code is maintained
-privately.
+GitHub Pages serves the production build from this repository. The source is maintained privately. The app uses React, TypeScript, Vite, React Router, React Intl, Zod, SCSS with system fonts and Workbox. The service worker is scoped to `/frontend-interview-lab-app/`.
 
-```
-.
-├── index.html              # app entry
-├── assets/                 # hashed JS/CSS bundles, per-language content, fonts
-├── icons/                  # PWA and Apple touch icons
-├── manifest.webmanifest    # PWA manifest (scope: /frontend-interview-lab-app/)
-├── sw.js, workbox-*.js     # generated service worker
-├── sw-compat.js            # keeps the update message from the earlier edition working
-├── .github/screenshots/    # images used in this README
-└── .nojekyll               # tells GitHub Pages to serve files as-is
-```
-
-The service worker and manifest are scoped to `/frontend-interview-lab-app/`, so they do not affect other
-pages on the same domain.
+No account or API key is required. The app does not upload your answers or send them to an AI service.
 
 ## License
 
-No license has been specified; all rights reserved by the author.
+All rights reserved by the author.
