@@ -4,7 +4,7 @@
 
 # Frontend Interview Lab
 
-**v3.0.0 · Live app · English & Serbian**
+**v3.1.0 · Live app · English & Serbian**
 
 Practice mid-level and senior frontend interviews with TypeScript, React and full-stack JavaScript.
 
@@ -17,9 +17,11 @@ Practice mid-level and senior frontend interviews with TypeScript, React and ful
 
 </div>
 
-![Today in version 3.0 with the six activities in a 21-minute plan and shortcuts to tests and topics](./.github/screenshots/today.png)
+![Today in version 3.1 with the six activities in a 21-minute plan and shortcuts to tests and topics](./.github/screenshots/today.png)
 
 ## Choose a session
+
+On wide screens you can read the question next to the answer choices or editor. The layout stacks on smaller screens. To limit animations, turn on reduced motion in your device settings.
 
 The app opens in Serbian on a fresh profile. Use **SR → English** to switch the interface, questions and explanations together.
 
@@ -56,7 +58,7 @@ The [eight TypeScript lessons](https://danilo3110.github.io/frontend-interview-l
 | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | ![Serbian home with four practice shortcuts](./.github/screenshots/mobile.png) | ![Test setup for ten unseen TypeScript questions](./.github/screenshots/mobile-test.png) | ![Dark mode explanation of why unknown requires narrowing](./.github/screenshots/feedback.png) |
 
-These screenshots show the published 3.0.0 app with sample activity. Mobile views use a 390 × 844 browser viewport.
+These screenshots show the published 3.1.0 app with sample activity. Mobile views use a 390 × 844 browser viewport.
 
 ## Explore all 21 topics
 
