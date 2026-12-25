@@ -4,7 +4,7 @@
 
 # Frontend Interview Lab
 
-**v3.1.0 · Live app · English & Serbian**
+**v3.1.1 · Live app · English & Serbian**
 
 Practice mid-level and senior frontend interviews with TypeScript, React and full-stack JavaScript.
 
@@ -44,6 +44,10 @@ The [eight TypeScript lessons](https://danilo3110.github.io/frontend-interview-l
 
 ## Inside a session
 
+With one or two questions, the desktop dashboard places the plan, progress and interactive examples in one row.
+
+![Short practice plan in dark mode](./.github/screenshots/short-plan.png)
+
 | Pick a topic                                                                                                                                                                           | Filter the question bank                                                                                                                                                                  |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [![Topic cards with individual questions and tests](./.github/screenshots/topics.png)](https://danilo3110.github.io/frontend-interview-lab-app/#/)                                     | [![React questions filtered by topic in dark mode](./.github/screenshots/question-bank-dark.png)](https://danilo3110.github.io/frontend-interview-lab-app/#/bank?topic=react)             |
@@ -58,7 +62,7 @@ The [eight TypeScript lessons](https://danilo3110.github.io/frontend-interview-l
 | ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | ![Serbian home with four practice shortcuts](./.github/screenshots/mobile.png) | ![Test setup for ten unseen TypeScript questions](./.github/screenshots/mobile-test.png) | ![Dark mode explanation of why unknown requires narrowing](./.github/screenshots/feedback.png) |
 
-These screenshots show the published 3.1.0 app with sample activity. Mobile views use a 390 × 844 browser viewport.
+These screenshots show the 3.1 series with sample activity. Mobile views use a 390 × 844 browser viewport.
 
 ## Explore all 21 topics
 
